@@ -1,0 +1,18 @@
+{
+  "name": "io.github.aiconvg/free-api-image",
+  "version": "0.1.0",
+  "description": "Free API image tools for MCP: convert/compress/resize/watermark, remove background and make ID photo. Shares existing free-api account quota via Bearer token.",
+  "homepage": "https://www.free-api.aiconvg.xin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiconvg/free-api-image-mcp.git"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "free-api-image-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
